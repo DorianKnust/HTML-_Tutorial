@@ -3,7 +3,65 @@ h1{
     font-size: 24px;
     outline: color(from color srgb r g b);
     text-align: center;
-    
+}
+
+.gitTitle{
+    background-color:darkgreen;
+    font-size: 24px;
+    outline: color(from color srgb r g b);
+    text-align: left;
+}
+
+.obereZeile{
+    display: flex;          
+    flex-direction: row; 
+    justify-content: space-between;
+}
+
+.obereZeile img{
+    width: 250px !important;
+    height: 250px !important;
+    object-fit: cover;
+    flex-direction: row;
+    border-radius: 5px;
+}
+
+.wichtig{
+    display: flex;          
+    flex-direction: row;      
+    justify-content: right;  
+    gap: 15px;               
+    width: 100%;             
+    margin-bottom: 30px;    
+    flex-wrap: nowrap;
+}
+
+.mittlereZeile{
+    display: flex;          
+    flex-direction: row;      
+    justify-content: center;  
+    gap: 15px;               
+    width: 100%;             
+    margin-bottom: 30px;    
+    flex-wrap: nowrap;
+}
+
+.unterezeile{
+    display: flex;          
+    flex-direction: row;      
+    justify-content: right;  
+    gap: 15px;               
+    width: 100%;             
+    margin-bottom: 30px;    
+    flex-wrap: nowrap;
+}
+
+.unterezeile img{
+    width: 250px !important;
+    height: 250px !important;
+    object-fit: cover;
+    flex-direction: row;
+    border-radius: 5px;
 }
 
 link{
