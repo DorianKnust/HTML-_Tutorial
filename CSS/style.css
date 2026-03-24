@@ -1,0 +1,64 @@
+h1{
+    background-color:darkgreen;
+    font-size: 24px;
+    outline: color(from color srgb r g b);
+    text-align: center;
+    
+}
+
+link{
+    font-size: 200px;
+}
+
+.naviLeiste{
+    background-color: darkgreen;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color:rgb(125, 136, 196)
+}
+
+.welcome{
+    font-size: 200px;
+    text-align: center;
+}
+
+.bildContainer {
+    display: flex;          
+    flex-direction: row;      
+    justify-content: center;  
+    gap: 15px;               
+    width: 100%;             
+    margin-bottom: 30px;    
+    flex-wrap: nowrap;
+}
+
+.bildContainer img{
+    width: 250px !important;
+    height: 250px !important;
+    object-fit: cover;
+    flex-direction: row;
+    border-radius: 5px;
+}
+
+.letzteZeile{
+    display: flex;
+    background-color: darkgreen;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.impressum{
+    text-align: left;
+}
+
+.version{
+    text-align: right;
+}
+
