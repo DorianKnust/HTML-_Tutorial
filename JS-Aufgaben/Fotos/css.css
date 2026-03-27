@@ -1,0 +1,17 @@
+.skipButton{
+    border: 5px solid black;
+    width: 130px;
+    text-align: center;
+}
+
+img{
+    width: 250px !important;
+    height: 250px !important;
+    object-fit: cover;
+    flex-direction: row;
+    border-radius: 5px;
+}
+
+body{
+    background-color: antiquewhite;
+}
