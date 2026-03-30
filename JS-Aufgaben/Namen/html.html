@@ -7,13 +7,23 @@
 </head>
 
 <body>
-    <h1>Willkommen</h1>
+    <h1 id="willkommenText">Willkommen</h1>
     <div>
         <h2 id="Vorname">Gib dein Vorname ein: 
-        <input type="text" id="userInput" placeholder="Hier tippen...">
+            <input type="text" id="userInputVor" placeholder="Hier tippen...">
+        </h2> 
     </div>
     
-    <h2 id="Nachname" class="box">Gib dein Nachname ein: </h2>
+    <div>
+        <h2 id="Nachname"> Gib dein Nachname ein: 
+            <input type="text" id="userInputNach" placeholder="Hier tippen..."> 
+        </h2>
+    </div>
+
+    <div>
+        <h2 onclick="nameSetzen()" class="box">Submit</h2>
+    </div>
+    
 
 <script src="js.js"></script>
 </body>

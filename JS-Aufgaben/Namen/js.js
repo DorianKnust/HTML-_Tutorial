@@ -1,12 +1,13 @@
-const userInput = document.getElementById('userInput'); 
-const nachname = document.getElementByID('Nachname'); 
+function nameSetzen() {
+    let vorname = document.getElementById('userInputVor');
+    let nachname = document.getElementById('userInputNach');
+    let willkommenText = document.getElementById('willkommenText');
 
-vorname.addEventListener('click', () => {
-    const text1 = userInput.value;
-    if(text1){
-        output.innerText = 'Dein Vorname ist ' + text1; 
+    if(vorname.value !== '' && nachname.value !== ''){
+        let text = 'Willkommen ' + vorname.value + ' ' + nachname.value; 
+        willkommenText.innerHTML = text; 
     } else {
-        output.innerText = 'Du hat vergessen deinen Vornamen einzugeben.'
+        'Vor oder Nachnname nicht gesetzt';
     }
     
-})
+}
