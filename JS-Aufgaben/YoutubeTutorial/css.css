@@ -1,0 +1,23 @@
+body{
+    background-color:bisque;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+}
+
+.margin-top{
+    margin-top: 100px;
+}
+
+.timer{
+    font-size: 60px;
+    color: aliceblue;
+    font-family: 'Roboto', sans-serif;
+}
+
+.menü img{
+    width: 50px;
+    height: 50px;
+}
