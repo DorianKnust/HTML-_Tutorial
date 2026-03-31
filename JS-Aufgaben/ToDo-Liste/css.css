@@ -1,0 +1,29 @@
+.ueberschrift{
+    text-align: center;
+    font-size: 35px;
+}
+
+body{
+    background-color:darkslategrey;
+    color: bisque;
+}
+
+.neueListe{
+    font-size: 40px;
+    border: 2px solid bisque;
+    width: 350px;
+    text-align: center;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+}
+
+.margin-top{
+    margin-top: 10px;
+}
+
+.liste{
+    font-size: 35px;
+}
