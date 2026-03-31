@@ -1,0 +1,42 @@
+.ueberschrift{
+    text-align: center;
+    font-size: 35px;
+}
+
+body{
+    background-color:darkslategrey;
+    color: bisque;
+}
+
+.neueListe{
+    font-size: 40px;
+    border: 2px solid bisque;
+    width: 350px;
+    text-align: center;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+}
+
+.margin-top{
+    margin-top: 10px;
+}
+
+.liste{
+    font-size: 35px;
+}
+
+input:checked + span{
+    text-decoration: line-through;
+    color: gray;
+}
+
+button {
+    background: none;
+    border: 1px solid bisque;
+    border-radius: 4px;
+    font-weight: bold;
+    padding: 2px 8px;
+}
