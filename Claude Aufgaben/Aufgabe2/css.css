@@ -1,0 +1,7 @@
+ .farbbox {
+    width: 200px;
+    height: 100px;
+    background-color: lightgray;
+    border-radius: 8px;
+    margin-bottom: 12px;
+ }
