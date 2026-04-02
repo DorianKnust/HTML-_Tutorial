@@ -3,28 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ToDo-Liste</title>
+    <title>ToDo-Liste 2.0</title>
     <link rel="stylesheet" href="css.css">
 </head>
 <body>
     <div class="ueberschrift">
-        <h1>ToDo-Liste</h1>
+        <h1>Meine Listen</h1>
     </div>
 
-    <div class="center" id="neueListe">
-        <h2 class="neueListe">Neue Liste erstellen</h2>
+    <div class="center" id="neueListeContainer">
+        <h2 class="neueListe" id="btnNeueListe">Neue Liste +</h2>
     </div>
 
-    <div>
-        <h2>Alle Listen:</h2>
-    </div>
+    <div class="main-container">
+        <div class="sidebar">
+            <h2>Deine Listen:</h2>
+            <ul id="alleListenLinks"></ul>
+        </div>
 
-    <div id="alleListen">
-        <ul id="displayArea">
-            <li>Einkaufen</li>
-            <li>Sport</li>
-            <li>Haushalt</li>
-        </ul>
+        <hr>
+
+        <div class="task-view">
+            <h2 id="aktuelleListeTitel">Wähle eine Liste aus</h2>
+            <button id="btnNeueAufgabe" style="display: none;">Aufgabe hinzufügen</button>
+            <ul id="displayArea">
+                </ul>
+        </div>
     </div>
 
     <script src="js.js"></script>

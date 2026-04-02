@@ -1,29 +1,68 @@
-.ueberschrift{
+body {
+    background-color: darkslategrey;
+    color: bisque;
+    font-family: sans-serif;
+}
+
+.ueberschrift {
     text-align: center;
     font-size: 35px;
 }
 
-body{
-    background-color:darkslategrey;
-    color: bisque;
-}
-
-.neueListe{
-    font-size: 40px;
+.neueListe {
+    font-size: 30px;
     border: 2px solid bisque;
-    width: 350px;
+    width: 300px;
     text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.center{
+.neueListe:hover {
+    background-color: bisque;
+    color: darkslategrey;
+}
+
+.center {
     display: flex;
     justify-content: center;
+    margin-bottom: 20px;
 }
 
-.margin-top{
+#alleListenLinks li {
+    list-style: none;
+    padding: 10px;
+    border: 1px solid bisque;
+    margin-bottom: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+#alleListenLinks li.active {
+    background-color: bisque;
+    color: darkslategrey;
+    font-weight: bold;
+}
+
+#displayArea {
+    font-size: 25px;
+}
+
+button {
+    background-color: bisque;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.erledigt {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.liste {
+    display: flex;
+    align-items: center;
     margin-top: 10px;
-}
-
-.liste{
-    font-size: 35px;
 }
